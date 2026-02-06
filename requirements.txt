@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+sentence-transformers
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+langchain-experimental
+tiktoken
+langchain-openai
+python-dotenv

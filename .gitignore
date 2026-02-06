@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.trae/
+01_chunking/output/
+faiss_index_demo/
